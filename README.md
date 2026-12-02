@@ -29,7 +29,7 @@ list silently drops the slower one.
 - [클라우드 시큐리티 9기 2주차: AWS 네트워크·보안 아키텍처와 FinOps, 데이터센터·CPU·GPU까지](https://twodragon.tistory.com/713)
 - [클라우드 시큐리티 9기 1주차 : 온프레미스 vs 클라우드 네트워크 아키텍처 비교부터 제로 트러스트 &amp; DevSecOps 핵심 정리](https://twodragon.tistory.com/712)
 
-<sub>Updated 2026-12-01 16:14 UTC — see <code>scripts/update_blog_posts.py</code></sub>
+<sub>Updated 2026-12-02 21:41 UTC — see <code>scripts/update_blog_posts.py</code></sub>
 
 <!-- BLOG-POSTS:END -->
 
