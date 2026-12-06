@@ -29,7 +29,7 @@ list silently drops the slower one.
 - [클라우드 시큐리티 9기 3주차: AWS 보안 점검과 FinOps를 한 장의 운영표로 연결하기](https://twodragon.tistory.com/714)
 - [클라우드 시큐리티 9기 2주차: AWS 네트워크·보안 아키텍처와 FinOps, 데이터센터·CPU·GPU까지](https://twodragon.tistory.com/713)
 
-<sub>Updated 2026-12-05 07:59 UTC — see <code>scripts/update_blog_posts.py</code></sub>
+<sub>Updated 2026-12-06 07:45 UTC — see <code>scripts/update_blog_posts.py</code></sub>
 
 <!-- BLOG-POSTS:END -->
 
