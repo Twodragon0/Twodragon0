@@ -23,13 +23,13 @@ list silently drops the slower one.
 
 **[Tistory](https://twodragon.tistory.com)**
 
+- [클라우드 시큐리티 9기 7주차: CI/CD와 공급망 보안 기초부터, 내 노트북에서 빌드·검사·digest 배포·서명 검증까지](https://twodragon.tistory.com/718)
 - [클라우드 시큐리티 9기 6주차: 컨테이너·Kubernetes 기초부터 런타임 보안까지, minikube로 Pod 띄우고 지키기](https://twodragon.tistory.com/717)
 - [클라우드 시큐리티 9기 5주차: AWS Control Tower와 SCP로 여러 계정의 감사 로그 지키기](https://twodragon.tistory.com/716)
 - [클라우드 시큐리티 9기 4주차: 자산 목록에서 ISMS-P 증적까지, 점검 결과를 개선 과제로 닫기](https://twodragon.tistory.com/715)
 - [클라우드 시큐리티 9기 3주차: AWS 보안 점검과 FinOps를 한 장의 운영표로 연결하기](https://twodragon.tistory.com/714)
-- [클라우드 시큐리티 9기 2주차: AWS 네트워크·보안 아키텍처와 FinOps, 데이터센터·CPU·GPU까지](https://twodragon.tistory.com/713)
 
-<sub>Updated 2026-12-10 14:33 UTC — see <code>scripts/update_blog_posts.py</code></sub>
+<sub>Updated 2026-12-11 15:20 UTC — see <code>scripts/update_blog_posts.py</code></sub>
 
 <!-- BLOG-POSTS:END -->
 
