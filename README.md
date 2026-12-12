@@ -29,7 +29,7 @@ list silently drops the slower one.
 - [클라우드 시큐리티 9기 4주차: 자산 목록에서 ISMS-P 증적까지, 점검 결과를 개선 과제로 닫기](https://twodragon.tistory.com/715)
 - [클라우드 시큐리티 9기 3주차: AWS 보안 점검과 FinOps를 한 장의 운영표로 연결하기](https://twodragon.tistory.com/714)
 
-<sub>Updated 2026-12-11 15:20 UTC — see <code>scripts/update_blog_posts.py</code></sub>
+<sub>Updated 2026-12-12 14:54 UTC — see <code>scripts/update_blog_posts.py</code></sub>
 
 <!-- BLOG-POSTS:END -->
 
