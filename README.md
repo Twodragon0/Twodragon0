@@ -29,7 +29,7 @@ list silently drops the slower one.
 - [클라우드 시큐리티 9기 6주차: 컨테이너·Kubernetes 기초부터 런타임 보안까지, minikube로 Pod 띄우고 지키기](https://twodragon.tistory.com/717)
 - [클라우드 시큐리티 9기 5주차: AWS Control Tower와 SCP로 여러 계정의 감사 로그 지키기](https://twodragon.tistory.com/716)
 
-<sub>Updated 2026-12-27 05:57 UTC — see <code>scripts/update_blog_posts.py</code></sub>
+<sub>Updated 2026-12-28 06:53 UTC — see <code>scripts/update_blog_posts.py</code></sub>
 
 <!-- BLOG-POSTS:END -->
 
